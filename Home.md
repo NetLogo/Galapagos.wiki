@@ -1,8 +1,14 @@
+## What is it?
+
+An experimental project where NetLogo runs on a web server and displays in a web browser. Supports multiple users, chat.
+
+Teletortoise is still in an early stage of development. (And it will probably end up being called something else.)
+
 ## Try it:
 
 [![go_button1.png](https://f.cloud.github.com/assets/161079/4045/c1b9c474-42f2-11e2-81ff-83ffb6402a5b.png)](http://li425-91.members.linode.com:9000)
 
-(Not working? Complain to [bugs@ccl.northwestern.edu](mailto:bugs@ccl.northwestern.edu))
+(not working? complain to [bugs@ccl.northwestern.edu](mailto:bugs@ccl.northwestern.edu))
 
 ## Instructions
 
