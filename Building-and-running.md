@@ -25,15 +25,3 @@ You may want to put Teletortoise up onto a remote web host for some reason or an
 Currently, the official test server is hosted by [Linode](http://www.linode.com/), and is accessible [here](http://li425-91.members.linode.com:9000).
 
 [[Interacting with the Linode Server]] has instructions for accessing the Play server and code running on the Linode instance.
-
-# Development team
-
-current: Jason Bertsche, Bryan Head, Seth Tisue
-
-past: Philip Woods
-
-# Previous Influences
-
-* [Seth Tisue's Wolf](https://github.com/SethTisue/Wolf)
-* [Philip Woods's node.js Web Client](https://github.com/NetLogo/NetLogo-Web-Client)
-* [NetLogo](https://github.com/NetLogo/NetLogo)
