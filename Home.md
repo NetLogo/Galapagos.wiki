@@ -24,8 +24,6 @@ Typing `/commands` at the Chatter prompt will tell you what additional commands 
 
 # Developer info
 
-Discussion about development is on the [netlogo-devel Google Group](https://groups.google.com/forum/?fromgroups#!forum/netlogo-devel).
-
 * [[Building and running]]
 * [[Interacting with the Linode Server]]
 * [[Web Host Survey]]
@@ -36,7 +34,11 @@ current: Jason Bertsche, Bryan Head, Seth Tisue
 
 past: Philip Woods
 
-development work is partly under the umbrella of the NSF-funded [InquirySpace](http://concord.org/projects/inquiryspace) project with our partners Concord Consortium and KCP Technologies
+Discussion about development is on the [netlogo-devel Google Group](https://groups.google.com/forum/?fromgroups#!forum/netlogo-devel).
+
+Teletortoise, like NetLogo, is open source software. Participation from interested open source contributors is very much welcome.
+
+Development work is partly under the umbrella of the NSF-funded [InquirySpace](http://concord.org/projects/inquiryspace) project with our partners Concord Consortium and KCP Technologies.
 
 # Screen shot
 
