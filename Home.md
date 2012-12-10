@@ -2,6 +2,8 @@
 
 An experimental project where NetLogo runs on a web server and displays in a web browser. Supports multiple users, chat.
 
+Here's a [screen shot](https://f.cloud.github.com/assets/161079/4022/feb9e892-42f0-11e2-90bb-951351a7051f.png).
+
 Teletortoise is still in an early stage of development. (And it will probably end up being called something else.)
 
 ## Try it:
@@ -39,10 +41,6 @@ Discussion about development is on the [netlogo-devel Google Group](https://grou
 Teletortoise, like NetLogo, is open source software. Participation from interested open source contributors is very much welcome.
 
 Development work is partly under the umbrella of the NSF-funded [InquirySpace](http://concord.org/projects/inquiryspace) project with our partners Concord Consortium and KCP Technologies.
-
-# Screen shot
-
-![Screen Shot 2012-12-10 at 12.41.53 PM.png](https://f.cloud.github.com/assets/161079/4022/feb9e892-42f0-11e2-90bb-951351a7051f.png)
 
 # Previous Influences
 
