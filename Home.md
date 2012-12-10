@@ -18,6 +18,8 @@ Typing `/commands` at the Chatter prompt will tell you what additional commands 
 
 # Developer info
 
+Discussion about development is on the [netlogo-devel Google Group](https://groups.google.com/forum/?fromgroups#!forum/netlogo-devel).
+
 * [[Building and running]]
 * [[Interacting with the Linode Server]]
 * [[Web Host Survey]]
