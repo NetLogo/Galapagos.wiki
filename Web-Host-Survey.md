@@ -16,6 +16,20 @@
 
 "Micro" instances are insufficient for Teletortoise; must be at least "Small".  A "Small" instance managed to handle several demos, including one at CCL-All that involved more than a dozen different users connected to it.
 
+## <font color="orange">Clever Cloud</font> (Last Updated: 7/8/13)
+
+### Pros
+* Good scaling capabilities
+* Allows use of websockets
+* Allows use of Play
+
+### Cons
+* Cost is twice that of Linode
+
+### Sidenotes
+
+We've yet to ever try running a server on Clever Cloud and seeing how it goes, so performance and reliability are currently unknowns.
+
 ## <font color="red">CloudFoundry</font> (Last Updated: 12/3/12)
 
 Does not support websockets.
