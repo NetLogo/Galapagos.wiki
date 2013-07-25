@@ -10,10 +10,12 @@ To push (assuming you added the tortoisejs remote):
 
 To pull:
 
-    git subtree push --prefix app/assets/javascripts/TortoiseJS tortoisejs master
+    git subtree pull --prefix app/assets/javascripts/TortoiseJS tortoisejs master --squash
 
 If `git subtree push` is telling you that you're behind the remote repo, but `git subtree pull` is telling you you're up to date, do:
 
     git push tortoisejs `git subtree split --prefix app/assets/javascripts/TortoiseJS <local branch>`:master --force
 
 That forces git to push the subtree's commits.
+
+Note that folders should not end with "/"!
