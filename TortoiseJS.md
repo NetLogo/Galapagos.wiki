@@ -19,3 +19,5 @@ If `git subtree push` is telling you that you're behind the remote repo, but `gi
 That forces git to push the subtree's commits.
 
 Note that folders should not end with "/"!
+
+Here is a great introduction to subtrees: https://blogs.atlassian.com/2013/05/alternatives-to-git-submodule-git-subtree/
