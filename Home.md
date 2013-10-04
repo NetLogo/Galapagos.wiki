@@ -6,6 +6,8 @@ Here's a [screen shot](https://f.cloud.github.com/assets/161079/4022/feb9e892-42
 
 Teletortoise is still in an early stage of development. (And it will probably end up being called something else.)
 
+See also [Tortoise](https://github.com/NetLogo/NetLogo/wiki/Tortoise).
+
 ## Try it:
 
 [![go_button1.png](https://f.cloud.github.com/assets/161079/4045/c1b9c474-42f2-11e2-81ff-83ffb6402a5b.png)](http://li425-91.members.linode.com:9000)
