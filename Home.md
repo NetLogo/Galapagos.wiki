@@ -32,7 +32,7 @@ Typing `/commands` at the Chatter prompt will tell you what additional commands 
 
 # Development team
 
-current: Jason Bertsche, Bryan Head, Seth Tisue
+current: Jason Bertsche, Bryan Head, Seth Tisue, Frank Duncan
 
 past: Philip Woods
 
