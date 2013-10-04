@@ -20,6 +20,8 @@ Press the Tab key to cycle between chat mode and issuing NetLogo commands to age
 
 The "Wolf/Sheep Predation" model is preloaded. Type `setup` at the observer prompt to initialize it. You might also type commands such as `go`, `repeat 20 [ wait 0.1 go ]`, `set grass? true`, and so forth.
 
+You can also pick any model from the NetLogo Models Library from the menu at the top.
+
 Typing `/help` at the Chatter prompt will tell you what keystrokes are available besides Tab.
 
 Typing `/commands` at the Chatter prompt will tell you what additional commands BizzleBot knows.
