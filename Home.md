@@ -1,6 +1,6 @@
 ## What is it?
 
-An experimental project where NetLogo runs on a web server and displays in a web browser. Supports multiple users, chat.
+An experimental project where NetLogo runs on a web server and displays in a web browser. Supports multiple users, chat. It may eventually replace HubNet.
 
 Here's a [screen shot](https://f.cloud.github.com/assets/161079/4022/feb9e892-42f0-11e2-90bb-951351a7051f.png).
 
