@@ -1,6 +1,6 @@
 ## What is Galapagos?
 
-It's a blanket name for web-based versions of NetLogo including Tortoise and Teletortoise.
+It's a blanket name for web-based versions of NetLogo including Tortoise and Teletortoise. The two projects share both server-side and client-side code, so at least for now they are in this same, single repository.
 
 ## What is Tortoise?
 
