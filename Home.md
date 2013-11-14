@@ -16,7 +16,7 @@ Teletortoise is still in an early stage of development. (And it will probably en
 
 See also [Tortoise](https://github.com/NetLogo/NetLogo/wiki/Tortoise).
 
-## Try it:
+## Try Teletortoise:
 
 [![go_button1.png](https://f.cloud.github.com/assets/161079/4045/c1b9c474-42f2-11e2-81ff-83ffb6402a5b.png)](http://li425-91.members.linode.com:9000)
 
