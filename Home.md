@@ -1,4 +1,12 @@
-## What is it?
+## What is Galapagos?
+
+It's a blanket name for web-based versions of NetLogo including Tortoise and Teletortoise.
+
+## What is Tortoise?
+
+see https://github.com/NetLogo/NetLogo/wiki/Tortoise
+
+## What is Teletortoise?
 
 An experimental project where NetLogo runs on a web server and displays in a web browser. Supports multiple users, chat. It may eventually replace HubNet.
 
