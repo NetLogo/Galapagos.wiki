@@ -22,7 +22,7 @@ See also [Tortoise](https://github.com/NetLogo/NetLogo/wiki/Tortoise).
 
 (not working? complain to [bugs@ccl.northwestern.edu](mailto:bugs@ccl.northwestern.edu))
 
-## Instructions
+### Teletortoise instructions
 
 You may choose any user name when you sign in. There are no user accounts. The name you enter serves to identify you in the chat room.
 
@@ -36,13 +36,13 @@ Typing `/help` at the Chatter prompt will tell you what keystrokes are available
 
 Typing `/commands` at the Chatter prompt will tell you what additional commands BizzleBot knows.
 
-# Developer info
+# Galapagos developer info
 
 * [[Building and running]]
 * [[Interacting with the Linode Server]]
 * [[Web Host Survey]]
 
-# Development team
+# Galapagos development team
 
 current: Jason Bertsche, Bryan Head, Seth Tisue, Frank Duncan
 
@@ -50,7 +50,7 @@ past: Philip Woods
 
 Discussion about development is on the [netlogo-devel Google Group](https://groups.google.com/forum/?fromgroups#!forum/netlogo-devel).
 
-Teletortoise, like NetLogo, is open source software. Participation from interested open source contributors is very much welcome.
+Galapagos, Tortoise, and Teletortoise are all part of NetLogo which is open source software. Participation from interested open source contributors is very much welcome.
 
 Development work is partly under the umbrella of the NSF-funded [InquirySpace](http://concord.org/projects/inquiryspace) project with our partners Concord Consortium and KCP Technologies.
 
