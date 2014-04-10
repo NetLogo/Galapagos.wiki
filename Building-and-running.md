@@ -1,13 +1,13 @@
 # Technical details
 
-* Utilizes the Play 2.1 web framework
+* Utilizes the Play 2.2 web framework
 * Server side: Uses Scala to interface with a 'NetLogo.jar' to provide headless workspaces
 * Client side: Uses CoffeeScript to define client behavior, whilst using HTML and CSS to define the visual structure
 
 # Installing
 
-* [Obtain a 2.1.x release of the Play framework](http://www.playframework.org/download)
-* Clone the Teletortoise repo
+* [Obtain a 2.2.x release of the Play framework](http://www.playframework.org/download)
+* Clone the Galapagos repo
 
 # Running Locally
 
@@ -19,7 +19,7 @@
 
 # Running Remotely
 
-You may want to put Teletortoise up onto a remote web host for some reason or another.  However, Teletortoise uses Web Sockets, and many popular hosts do not support Web Sockets at the moment.  On top of that, there are also several other things to be taken into consideration when launching Teletortoise remotely.  Please see [this page](https://github.com/NetLogo/Teletortoise/wiki/Web-Host-Survey) for a comparison of different web hosting choices considered for Teletortoise.
+You may want to put Galapagos up onto a remote web host for some reason or another.  However, Galapagos uses Web Sockets, and many popular hosts do not support Web Sockets at the moment.  On top of that, there are also several other things to be taken into consideration when launching Galapagos remotely.  Please see [this page](https://github.com/NetLogo/Galapagos/wiki/Web-Host-Survey) for a comparison of different web hosting choices considered for Galapagos.
 
 # "Official" test server
 
