@@ -38,9 +38,9 @@ Does not support websockets.
 
 Does not support Play Framework 2.x.  I'm aware of the existence of [this](https://github.com/mchv/play2-on-dotcloud), but it has not always proven reliable; last time I tried to use it, it repeatedly failed to deploy my application.  Also, I find the long wait times for deployment and the lack of control over the server to be annoying.  Currently, I'm preferring a more-configurable setup.
 
-## <font color="red">Heroku</font> (Last Updated: 12/3/12)
+## <font color="green">Heroku</font> (Last Updated: 7/16/14)
 
-Does not support websockets.
+Formerly didn't support websockets.  It now does, but hasn't yet been evaluated by us.
 
 ## <font color="green">Linode</font> (Last Updated: 12/3/12)
 
