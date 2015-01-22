@@ -10,7 +10,7 @@ see https://github.com/NetLogo/NetLogo/wiki/Tortoise
 
 An experimental project where NetLogo runs on a web server and displays in a web browser. Supports multiple users, chat. It may eventually replace HubNet.
 
-Here's a [screen shot](https://f.cloud.github.com/assets/161079/4022/feb9e892-42f0-11e2-90bb-951351a7051f.png).
+Here's a [very old screen shot](https://f.cloud.github.com/assets/161079/4022/feb9e892-42f0-11e2-90bb-951351a7051f.png).
 
 Teletortoise is still in an early stage of development. (And it will probably end up being called something else.)
 
@@ -44,9 +44,9 @@ Typing `/commands` at the Chatter prompt will tell you what additional commands 
 
 # Galapagos development team
 
-current: Jason Bertsche, Bryan Head, Seth Tisue, Frank Duncan
+current: Jason Bertsche, Bryan Head, Robert Grider
 
-past: Philip Woods
+past: Seth Tisue, Frank Duncan, Philip Woods
 
 Discussion about development is on the [netlogo-devel Google Group](https://groups.google.com/forum/?fromgroups#!forum/netlogo-devel).
 
