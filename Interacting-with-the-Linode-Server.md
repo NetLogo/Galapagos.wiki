@@ -4,6 +4,6 @@ After `ssh`ing in, you'll probably want to connect to the primary Play server.  
 
 If you wish to view the server's log file, you can find it at `./logs/application.log`.  To update the code, use `git pull`.  To launch the server, use `play start`.
 
-In order to update the server to the latest code, it's generally wise to restart the machine before relaunching Play.  In order to restart the machine, please run `/usr/local/Galapagos/shutdown.sh` to safely shutdown Play, and then `sudo reboot` to restart the machine.  Once the server is back online, you must then navigate to `/usr/local/Galapagos` and run `play start`.  Make sure that you disconnect from the Play server (`ctrl+D`) before disconnecting from the machine.
+In order to update the server to the latest code, it's generally wise to restart the machine before relaunching Play (since consecutive launchings of Play have been correlated with "out of memory" errors).  In order to restart the machine, please run `/usr/local/Galapagos/shutdown.sh` to safely shutdown Play, and then `sudo reboot` to restart the machine.  Once the server is back online, you must then navigate to `/usr/local/Galapagos` and run `play start`.  Make sure that you disconnect from the Play server (`ctrl+D`) before disconnecting from the machine.
 
 (Certainly, a lot of this could be automated by anyone who cared to do so.)
