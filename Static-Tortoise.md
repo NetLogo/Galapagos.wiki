@@ -20,7 +20,6 @@ The benefits of these enhancements should be weighed with respect to the cost of
 * Ability to pre-render pages with given query-params and/or bodies
 * Automatic zip/tar as part of sbt task
 * Automatically gzip generated pages for reduced download footprint
-
 * Ability to automatically upload generated files to appropriate server/service
 
 ### Operational  Overview
@@ -31,4 +30,16 @@ At present, the trial site is hosted on Amazon's CloudFront CDN at http://d2xmak
 
 This section will do a brief walkthrough of some key tasks on Amazon. The site that cloudfront sources from is called an "Origin" and can be any site to which CloudFront has access. In our case, we have opted to use Amazon S3 for ease-of-setup, low-cost, and familiarity.
 
-The first step is uploading files. From the Amazon dashboard, we choose S3, then navigate to the bucket which is serving as our origin, in this case "sample-cdn".
+The first step is uploading files. From the Amazon dashboard, we choose S3, then navigate to the bucket which is serving as our origin, in this case "sample-cdn". Once in the bucket, we can choose Actions -> Upload, and upload files (including directories). Once the files have been uploaded, we select them and choose Actions -> Make Public, which allows them to be accessible to CloudFront. For files with an extension, S3 will guess the appropriate mime type. If a file doesn't have an extension, a mime-type needs to be set. We click on an uploaded file ("create-standalone", for instance, is an html page, even though it lacks the html extension), choose Properties -> Metadata and next to the key `Content-Type` we enter `text/html; encoding=utf-8`. 
+
+Once we've uploaded files, if there are any that have the same name and changed content since we've last deployed, we need to invalidate the CloudFront cache. We do this by returning to the Amazon menu and selecting "CloudFront" and choosing the appropriate distribution - the one with sample-cdn as origin in this case. Clicking on the origin ID, we choose the "invalidations" tab and choose "Create Invalidation". We then enter in the path of the object we want to invalidate - `/create-standalone` in this case - and choose invalidate. Note that if multiple files have changed, they can all be invalidated at once. Invalidations take several minutes to propagate, so be aware that the experience may be inconsistent during this time.
+
+We also want to collect information about site use from time to time. Within our CloudFront distribution, we can choose "Usage" in the left-hand bar to see a report on the number of requests per day. Choosing "Viewers", also in the left-hand bar, will enable us to see data about user browsers, devices, operating system, and country. For data preservation, we have also configured CloudFront to log to a separate s3 bucket, named `ssl-cdn-logs` in this case. In the bucket we find a bunch of gzipped log files that can be used to track requests.
+
+This has been a very cursory overview. For more information, see Amazon's documentation on [CloudFront](http://aws.amazon.com/documentation/cloudfront/) and [S3](http://aws.amazon.com/documentation/s3/). If you would like to login and take a look around for yourself, Robert can provide credentials.
+
+### Remaining Work
+
+* Per Uri, we are still waiting on a final decision about the URL for NetLogo Web.
+* A final method needs to be chosen for hosting. If we're hosting on Amazon, a CCL Account should be created that is billable (not a personal account). 
+* Feel free to add any additional items here.
