@@ -2,7 +2,7 @@
 This page outlines how the static Galapagos generator works and outlines the procedure involved with serving tortoise statically from the Amazon CloudFront CDN. It shouldn't be too difficult to adapt the method of serving to fit other environments like an Apache/Nginx webserver, or another CDN.
 
 ### Architectural Overview
-Galapagos-static depends on the scala.js tortoise artifact. It also depends on a new SBT Plugin `play-scrape`, which is in a private bitbucket repository pending a question on whether it should be a NetLogo or a private repository. Robert has the link and it will be provided upon request.
+Galapagos-static depends on the scala.js tortoise artifact. It also depends on a new SBT Plugin `play-scrape`, which is in a private bitbucket repository pending resolution of whether it should be a NetLogo public or private github repository. Robert can share the link with any bitbucket user account and will do so upon request.
 
 Play-Scrape is configured through the sbt settingKey `scrapeRoutes`, it looks like:
 ```scala
