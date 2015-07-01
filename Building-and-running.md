@@ -7,7 +7,7 @@
 # Installing
 
 * Install [SBT](http://www.scala-sbt.org/) (on Mac OS X, `brew install sbt`)
-* Install [Node](https://www.npmjs.com) (on Mac OS X, `brew install node`)
+* Install [Node](https://www.npmjs.com) and [NPM](https://www.npmjs.com) (on Mac OS X, `brew install node` installs both)
 * Clone the Galapagos repo
 
 # Running Locally
