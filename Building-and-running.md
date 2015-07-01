@@ -1,7 +1,7 @@
 # Technical details
 
 * Utilizes the Play 2 web framework
-* Server side: Uses Scala to interface with a 'NetLogo.jar' to provide headless workspaces
+* Server side: Uses Scala to run the NetLogo Web compiler
 * Client side: Uses CoffeeScript to define client behavior, whilst using HTML and CSS to define the visual structure
 
 # Installing
