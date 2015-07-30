@@ -9,9 +9,15 @@ Play-Scrape is configured through the sbt settingKey `scrapeRoutes`, it looks li
 ```scala
 scrapeRoutes ++= Seq("/create-standalone", "/tortoise", "/model/list.json", "/model/statuses.json", "/netlogo-engine.js", "/netlogo-agentmodel.js", "/netlogoweb.js")
 ```
-These are the routes that are scraped. The task that does the scrape is `scrapePlay`. After `scrapePlay` has been run, `target/play-scrape` will contain the contents of the scrape. This includes all assets that play would use, copied over to the appropriate path within the directory. This directory could be zipped or tarred for deployment, or just served from the directory as-is. Note that the play routes assume that the application is located at the server root. It is possible to change this by setting the value of `scrapeContext` in your sbt build-file, which will scope all routes and assets under the provided path. Example:
+These are the routes that are scraped. The task that does the scrape is `scrapePlay`. After `scrapePlay` has been run, `target/play-scrape` will contain the contents of the scrape. This includes all assets that play would use, copied over to the appropriate path within the directory. This directory could be zipped or tarred for deployment, or just served from the directory as-is.
+
+Note that the play routes assume that the application is located at the server root. It is possible to change this by setting the value of `scrapeContext` in your sbt build-file, which will scope all routes and assets under the provided path. Example:
 ```scala
 scrapeContext := "/sub/"
+```
+
+The scraper assumes that the asset paths are relative. To use `absoluteURL`, you will need to provide the scraper with a domain name, like this:
+```scala
 ```
 
 #### Potential Enhancements to the Scraper
