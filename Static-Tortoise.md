@@ -36,7 +36,7 @@ aws_secret_access_key=<secretaccesskey>
 ```
 Our build is setup to look for the credential name `nlw-admin` on your local machine. Robert can provide you with access key and secret access key credentials to allow you to upload.
 
-Travis is configured to upload when the build succeeds on the master branch. Travis amazon credentials are specified as encrypted secrets within the Travis file. Note that `TRAVIS_BRANCH` is set to the targeted branch for Travis PR builds, so we must check that we are not building from a PR. It would be possible to deploy from multiple branches, assuming alternate environments had been setup, just add the branch name and amazon environment IDs to the Galapagos [`build.sbt`](https://github.com/NetLogo/Galapagos/blob/master/build.sbt#L87-L103).
+Travis is configured to upload when the build succeeds on the master branch. Travis amazon credentials are specified as encrypted secrets within the Travis file. Note that `TRAVIS_BRANCH` is set to the targeted branch for Travis PR builds, so we must check that we are not building from a PR. It would be possible to deploy from multiple branches, assuming alternate environments had been setup, just add the branch name and amazon environment IDs to the Galapagos [`build.sbt`](https://github.com/NetLogo/Galapagos/blob/dfe73796ee21241609d5c26581ed91ed272c4a0c/build.sbt#L100-L109).
 
 #### Potential Enhancements to the Scraper
 The benefits of these enhancements should be weighed with respect to the cost of implementation and the expected length of service of Static NetLogo Web. If we're only going to be using NetLogo Web for a month while we get our feet under us, none of these are probably worthwhile. If we expect that time to be more than a year, perhaps a great many become worthwhile.
