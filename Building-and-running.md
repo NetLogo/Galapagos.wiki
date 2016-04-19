@@ -5,6 +5,8 @@
 
 # Installing
 
+* Install [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (on Mac OS X, `brew cask install java`)
+  * You need to make sure that you have Java 8 in particular on your `PATH`.  Otherwise, when you attempt to run SBT, you will get an error like `Unsupported major.minor version 51.0`.
 * Install [SBT](http://www.scala-sbt.org/) (on Mac OS X, `brew install sbt`)
 * Install [Node](https://www.npmjs.com) and [NPM](https://www.npmjs.com) (on Mac OS X, `brew install node` installs both)
 * Clone the Galapagos repo
