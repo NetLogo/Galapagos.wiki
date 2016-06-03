@@ -28,3 +28,8 @@ You have made changes in the Tortoise repository and you want to run and visuali
 * Run `publishLocalVersioned tortoiseJVM`.  
 This will publish the two Tortoise `.jar`s to your local `.jar` repository `(in ~/.ivy2)`, which will help do test.
 
+###What next with the new version?
+Copy the new version and paste in in `build.sbt` in the `Galapagos` directory where you see `val tortoiseVersion = "version"`  
+It is important to note that, if you did not commit your work in the `Tortoise` repository, the version will be something like `1.0......-dirty`. So make sure to include `dirty` in your `build.sbt`  
+ `
+
