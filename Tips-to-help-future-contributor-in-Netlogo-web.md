@@ -26,7 +26,7 @@ You have made changes in the Tortoise repository and you want to run and visuali
 * Launch the SBT command as explained above.
 * Run `publishLocalVersioned netLogoWeb`.
 * Run `publishLocalVersioned tortoiseJVM`.  
-This will publish the two Tortoise `.jar`s to your local `.jar` repository `(in ~/.ivy2)`, which will help do test.
+This will publish the two Tortoise `.jar`s to your local `.jar` repository `(~/.ivy2)`, which will help do test.
 
 ###What next with the new version?
 Copy the new version and paste in in `build.sbt` in the `Galapagos` directory where you see `val tortoiseVersion = "version"`  
