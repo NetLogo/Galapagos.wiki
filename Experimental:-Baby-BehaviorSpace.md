@@ -1,6 +1,6 @@
 Example usage of Baby BehaviorSpace:
 
-```
+```javascript
 // Log the results from BBS when they come in
 window.addEventListener("message", function (e) {
   if (e.data.type === "baby-behaviorspace-results") {
@@ -42,7 +42,7 @@ document.getElementById('model-container').contentWindow.postMessage({ type: "ru
 
 The config object should fit this type:
 
-```
+```scala
 type Metric = {
   interval: Number
 , reporter: String // NetLogo code that is () => Any
