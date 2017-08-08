@@ -60,9 +60,9 @@ type BehaviorSpaceConfig =
                        | { type: "cartesianProduct", variables: Array[VariableConfig] }
     repetitionsPerCombo: Number
     metrics:             Object[Metric]
-    setup:               String // NetLogo code that is () => Unit
-    go:                  String // NetLogo code that is () => Unit
-    stopCondition:       String // NetLogo code that is () => Boolean
+    setupCode:           String // NetLogo code that is () => Unit
+    goCode:              String // NetLogo code that is () => Unit
+    stopConditionCode:   String // NetLogo code that is () => Boolean
     iterationLimit:      Number
   }
 ```
