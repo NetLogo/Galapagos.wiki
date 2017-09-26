@@ -5,7 +5,7 @@
 * [[Updating the Models Library in This Repo]]
 
 Experimental Features
-* [[Experimental: Baby BehaviorSpace]] 
+* [[Baby BehaviorSpace]] 
 
 Archive - The following items are out-of-date, but are kept for historical reference.
 * [[Web Host Survey]]
