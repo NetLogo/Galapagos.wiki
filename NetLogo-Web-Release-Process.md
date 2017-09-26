@@ -1,4 +1,4 @@
-The goal of the NetLogo Web release process is to give a single source of truth for end-user information on release updates, namely the [What's New](http://netlogoweb.org/whats-new) page on netlogoweb.org.  It's also desirable to have the standard practices recorded for reference. 
+The goal of the NetLogo Web release process is to give a single source of truth for end-user information on release updates, namely the [What's New](http://netlogoweb.org/whats-new) page on netlogoweb.org.  We'll also include our version updates for reference on that page.  It's also desirable to have the standard practices recorded for reference. 
 
 ## Process for Version Update
 
@@ -18,7 +18,7 @@ The goal of the NetLogo Web release process is to give a single source of truth 
   * The final commit should be to update release notes in Galapagos.  
     * Grab anything relevant from the Galapagos commits, along with the Tortoise and NetLogo commits if there are updates to those upstream packages.  
     * Bug fixes and features should be included in release notes.  Strictly internal issues such as refactoring, dependency updates without new features, and similar can be omitted.
-  * Update version number in Galapagos (at the moment I don't think this is tracked).  
+    * Add the version number along with the date for the release, also.  
 * If the release included a published Tortoise update, also mark the appropriate commit in Tortoise's `master` branch with a Github release Tag.  
   * Decide on a patch or minor version increase.  
 
