@@ -2,6 +2,8 @@ The goal of the NetLogo Web release process is to give a single source of truth 
 
 ## Process for Version Update
 
+Even though Tortoise and Galapagos are primarily only used by the CCL for our projects, having version numbers helps when discussing updates to the software both internally and with external users.
+
 * We will try to follow something resembling a [proper semantic versioning scheme](http://semver.org/) - MAJOR.MINOR.PATCH.  
   * PATCH is for bug fixes and non-disruptive internal infrastructure changes only.  
   * MINOR is incremented for added features but no API changes.  
