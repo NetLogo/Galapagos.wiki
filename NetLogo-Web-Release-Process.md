@@ -24,7 +24,7 @@ The goal of the NetLogo Web release process is to give a single source of truth 
 
 ## Emergencies
 
-If an update has to go out immediately, for an urgent bug fix or a feature that is immediately required for some reason, it should bypass the `staging` branch and go immediately to `master`, once properly tested on its own.  Then `staging` will have to rebase to the new `master` before the normal deploy cycle can continue.  
+If an update has to go out immediately, for an urgent bug fix or a feature, it should bypass the `staging` branch and be pushed immediately to `master`, once properly tested on its own.  Release tags should then be added as normal for Galapagos and Tortoise, if appropriate.  The `staging` branch will have to rebase to the new `master` before the normal deploy cycle can continue.  
 
 ## Future Items
 
