@@ -6,9 +6,3 @@
 
 Experimental Features
 * [[Baby BehaviorSpace]] 
-
-Archive - The following items are out-of-date, but are kept for historical reference.
-* [[Web Host Survey]]
-* [[Interacting with the Linode Server]]
-* [[How To: Use NetLogo Web Syntax Highlighting in the Browser]]
-* [[TortoiseJS]]
