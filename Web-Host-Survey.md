@@ -1,3 +1,5 @@
+**The following information is out-of-date, but kept for historical reference.**
+
 ## <font color="orange">Amazon EC2</font> (Last Updated: 12/3/12)
 
 ### Pros
