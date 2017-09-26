@@ -1,3 +1,5 @@
+**This feature is experimental and should be used with caution.**
+
 Example usage of Baby BehaviorSpace:
 
 ```javascript
