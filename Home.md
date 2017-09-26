@@ -1,6 +1,6 @@
 ## What is Galapagos?
 
-It's basically just a Play application that serves up NetLogo Web pages.  To learn more about the various facets of the project, see [the Tortoise repository](https://github.com/NetLogo/NetLogo/wiki/Tortoise).
+It's basically just a Play application that serves up NetLogo Web pages.  To learn more about the various facets of the project, see [the Tortoise GitHub repository](https://github.com/NetLogo/NetLogo/wiki/Tortoise).
 
 # Galapagos development team
 
