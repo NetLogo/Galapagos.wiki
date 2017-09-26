@@ -1,3 +1,5 @@
+**The following information is out-of-date, but kept for historical reference.**
+
 The Galapagos/Linode/Play server is accessible via browser [here](http://li425-91.members.linode.com:9000).  Should you seek to `ssh` into the server, you should ask Jason to create an account for you.  After that, the host that you will `ssh` into will be the following: `li425-91.members.linode.com`.  (A nicer name may be forthcoming.)
 
 After `ssh`ing in, you'll probably want to connect to the primary Play server.  You are asked not to launch additional Play instances, though, since this Linode instance isn't exactly a beast of mythological proportions.  Instead, you should only really interact with the server that runs on port 9000. Please access the server directory by switching to the `galapagos` user - `sudo su - galapagos`. Switching users will put you in `/usr/local/Galapagos`, the `galapagos` user's home directory, where the Galapagos code is located.
