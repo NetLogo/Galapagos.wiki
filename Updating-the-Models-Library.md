@@ -1,3 +1,5 @@
+Updates to [the NetLogo models library](https://github.com/NetLogo/models) have to be copied in a manual process to Galapagos for deployment.  It may be possible to automate some of these steps, but for the time being this hasn't been a big enough burden that's done frequently enough to warrant it.  
+
 The steps to update the models library are pretty straightforward.  We use Tortoise as the starting point, since we want to run some quick compiler and engine tests on the updates before deploying them to Galapagos and netlogoweb.org.  Once Tortoise is updated, we copy models to Galapagos, then do some clean-up, and commit the changes.  
 
 ## Tortoise
