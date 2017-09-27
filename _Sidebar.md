@@ -1,7 +1,7 @@
 [[Home]]
 * [[Technical Details]]
 * [[Building and Running]]
-* [[Contribution Guide]]
+* [[Contributing]]
 * [[Static Tortoise]]
 * [[Updating the Models Library for Galapagos]]
 
