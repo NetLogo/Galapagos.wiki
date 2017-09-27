@@ -18,9 +18,9 @@ If you have made changes in the Tortoise repository and you want to try them out
 
 This will publish the two Tortoise `.jar`s to your local `.jar` repository (`~/.ivy2`), which will make them accessible to you in your local copy of Galapagos.
 
-* Find the new version hash that was just published.  You can check Git or the logs that 
-  * Example:  `[info] Packaging ~/Github/Tortoise/netlogo-web/target/netlogowebjs-1.0-e9dc67a.jar ...`
-  * `$VERSION_HASH` should be `e9dc67a`
+* Find the new version hash that was just published.  You can check Git or from the logs that printed during `publishLocalVersioned`.
+  * Example log entry:  `[info] Packaging ~/Github/Tortoise/netlogo-web/target/netlogowebjs-1.0-e9dc67a.jar ...`
+  * So `$VERSION_HASH` should be `e9dc67a`
 * Copy the new version hash into the Galapagos repository's `build.sbt`, where we set `tortoiseVersion`.
   * Example:  `val tortoiseVersion = "1.0-$VERSION_HASH"` or `val tortoiseVersion = "1.0-e9dc67a"` as per the above.
   
