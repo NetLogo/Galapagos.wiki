@@ -20,7 +20,7 @@ git reset --hard $COMMIT_HASH
   * `compilerJVM/testOnly *TestModelDumps`
 * Run changed models through the TestModels tests, just in case.  Resolve any issues.
   * `netLogoWeb/testOnly *TestModels -- -z ChangedModelOne -z ChangedModelTwo`
-* Add and commit the models in Tortoise
+* Add and commit the models and any testing fixes in Tortoise.
   * `git add models`
   * `git commit -m "Infra: Update models library"`
 
