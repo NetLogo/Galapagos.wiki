@@ -1,4 +1,5 @@
 [[Home]]
+* [[Technical Details]]
 * [[Building and Running]]
 * [[Contribution Guide]]
 * [[Static Tortoise]]
