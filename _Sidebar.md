@@ -3,7 +3,7 @@
 * [[Building and Running]]
 * [[Contributing]]
 * [[Static Tortoise]]
-* [[Updating the Models Library for Galapagos]]
+* [[Updating the Models Library]]
 
 Experimental Features
 * [[Baby BehaviorSpace]] 
