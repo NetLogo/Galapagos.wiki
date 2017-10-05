@@ -22,8 +22,9 @@ Even though Tortoise and Galapagos are primarily only used by the CCL for our pr
     * Grab anything relevant from the Galapagos commits, along with the Tortoise and NetLogo commits if there are updates to those upstream packages.  
     * Bug fixes and features should be included in release notes.  Strictly internal issues such as refactoring, dependency updates without new features, and similar can be omitted.
     * Add the version number along with the date for the release, also.  
+  * Merge staging to master and push to Github for Jenkins deploy.  
   * Make the Galapagos commit with a proper release Tag.  
-* If the release included a published Tortoise update, also mark the appropriate commit in Tortoise's `master` branch with a Github release Tag.  
+* If the release included a published Tortoise update, also mark the appropriate commit in Tortoise's `master` branch with a Github release Tag.
   * Make sure to decide on a patch or minor version increase.  
 
 ## Emergencies
