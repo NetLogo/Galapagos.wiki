@@ -14,7 +14,7 @@ If you have made changes in the Tortoise repository and you want to try them out
 
 * Launch `./sbt` in the Tortoise repository, if you haven't already.
 * Run `publishLocalVersioned netLogoWeb`.
-* Run `publishLocalVersioned tortoiseJVM`.  
+* Run `publishLocalVersioned compilerJVM`.  
 
 This will publish the two Tortoise `.jar`s to your local `.jar` repository (`~/.ivy2`), which will make them accessible to you in your local copy of Galapagos.
 
