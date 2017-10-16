@@ -10,7 +10,7 @@ Galapagos includes some automated tests, but at the moment most feature testing 
 
 ## Publishing Tortoise Changes
 
-If you have made changes in the Tortoise repository and you want to try them out in the browser, do the following:
+If you have made changes in the Tortoise repository and you want to try them out in the browser using Galapagos, do the following:
 
 * Launch `./sbt` in the Tortoise repository, if you haven't already.
 * Run `publishLocalVersioned netLogoWeb`.
