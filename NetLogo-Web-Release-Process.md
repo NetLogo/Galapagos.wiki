@@ -15,7 +15,8 @@ Even though Tortoise and Galapagos are primarily only used by the CCL for our pr
 ## Process for Release  
 
 * Add any commits to the Galapagos `staging` branch as they are completed.  All tests should pass.
-  * It is permissible to force-push fixes to staging in order to preserve a linear commit history, but hopefully this will be a rare occurence.  
+  * It is permissible to force-push fixes to `staging` in order to preserve a linear commit history, but hopefully this will be a rare occurence.  
+  * Verify that the changes don't have any undesirable side-effects and perform any other smoke testing needed at [https://staging.netlogoweb.org](https://staging.netlogoweb.org).
 * Release `staging` to `master` on a schedule, probably once per week, marking the release with a matching Tag in Github.
   * Decide on a patch or minor version increase (major should track Tortoise).  
   * The final commit should be to update release notes in Galapagos.  
@@ -33,8 +34,7 @@ If an update has to go out immediately, for an urgent bug fix or a feature, it s
 
 ## Future Items
 
-* It would be somewhat easy to then add a secondary AWS environment to deploy the `staging` code to for some basic smoke testing before release to production.  These tests could possibly be automated with Selenium or another web UI testing suite.  
 * Another great addition would be A/B feature testing.  This allows new features to appear for some users for "live" tests, but they can also be easily deactivated by system configuration if things are not working right, or fully activated if things are going well.  
 * There is an opportunity to automate the creation of the What's New information.  
   * Ideally we'd be able to pull the commit messages from Github since the prior releases (NetLogo, Tortoise, Galpagos) into a document as a starting point.    
-  * Currently the What's New page is HTML, it might be nice to have the updates delivered in an easy to edit format like Markdown.  
+  * Currently the What's New page is plain HTML, it might be nice to have the updates delivered in an easy to edit format like Markdown that is auto-converted.  
