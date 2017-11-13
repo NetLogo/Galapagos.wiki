@@ -16,6 +16,7 @@ Galapagos depends heavily on Tortoise to handle a lot of the work of running mod
 
 * In your terminal, navigate into the root of the Galapagos repository folder.
 * You may need to run `npm install` the first time after cloning to get CoffeeScript installed locally at the correct version, especially if you've never cloned or built Galapagos before.  
+  * If you don't do this, you may see an error like `/app/assets/javascripts/TortoiseJS/agent/component/widget.coffee:23: unexpected = ".updateWidgetValue": (_, { proxies = {}, triggers = {}, values = {}}) ->` - this is because the package we use for CoffeeScript has an older version than what might be installed on your system.  You must have npm install the correct version for Galapagos to use.  
 * Run the `sbt` command to start the build, test, and run tool.  
 * Run the command `run <desired port number>` (port number is optional, defaults to 9000)
 * Open your browser and connect to the URL `http://localhost:<desired port number from above>`
