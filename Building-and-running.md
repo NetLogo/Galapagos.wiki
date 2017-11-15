@@ -36,6 +36,6 @@ For more info on building and testing Tortoise, see [the Tortoise wiki](https://
 
 You should now be ready to make changes and see them when `run`ing Galapagos locally!  If you need to see results from a Tortoise change in Galapagos or you want to try fixing some issues or making some improvements be sure to read our [[Contributing]] guide.  
 
-### Dockeried
+### Dockerized
 
-https://github.com/yangboz/Galapagos/blob/master/Dockerfile
+Here is a [community provided Docker file](https://github.com/yangboz/Galapagos/blob/master/Dockerfile) for easy build and deployment of Galapagos.  Please verify the file does what you'd like (and nothing else) before using, the CCL providers no guarantees for it.  
