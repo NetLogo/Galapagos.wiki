@@ -41,4 +41,4 @@ You should now be ready to make changes and see them when `run`ing Galapagos loc
 
 ### Dockerized
 
-Here is a [community provided Docker file](https://github.com/yangboz/Galapagos/blob/master/Dockerfile) for easy build and deployment of Galapagos.  Please verify the file does what you'd like (and nothing else) before using, the CCL providers no guarantees for it.  
+Here is a [community provided Docker file](https://github.com/yangboz/Galapagos/blob/master/Dockerfile) for easy build and deployment of Galapagos.  Please verify the file does what you'd like (and nothing else) before using, the CCL provides no guarantees for it.  
