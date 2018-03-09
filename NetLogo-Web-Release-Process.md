@@ -15,11 +15,11 @@ Even though Tortoise and Galapagos are primarily only used by the CCL for our pr
 ## Process for Release  
 
 * Add any commits to the Galapagos `staging` branch as they are completed.  All tests should pass.
-  * It is permissible to force-push fixes to `staging` in order to preserve a linear commit history, but hopefully this will be a rare occurence.  
+  * It is permissible to force-push fixes to `staging` to fix omissions or small bugs in order to preserve a linear commit history, but hopefully this will be a rare occurrence.  
   * Verify that the changes don't have any undesirable side-effects and perform any other smoke testing needed at [https://staging.netlogoweb.org](https://staging.netlogoweb.org).
 * Release `staging` to `master` on a schedule, probably once per week, marking the release with a matching Tag in Github.
   * Decide on a patch or minor version increase (major should track Tortoise).  
-  * The final commit should be to update release notes in Galapagos.  
+  * The final commit should be to update the release notes and `NETLOGO_VERSION` in Galapagos.  
     * Grab anything relevant from the Galapagos commits, along with the Tortoise and NetLogo commits if there are updates to those upstream packages.  
     * Bug fixes and features should be included in release notes.  Strictly internal issues such as refactoring, dependency updates without new features, and similar can be omitted.
     * Add the version number along with the date for the release, also.  
