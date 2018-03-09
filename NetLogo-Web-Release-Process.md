@@ -2,14 +2,14 @@ The goal of the **NetLogo Web** release process is to give a single source of tr
 
 ## Process for Version Update
 
-Even though Tortoise and Galapagos are primarily only used by the CCL for our projects, having version numbers helps when discussing updates to the software both internally and with external users.
+Even though **Tortoise** and **Galapagos** are primarily only used by the CCL for our projects, having version numbers helps when discussing updates to the software both internally and with external users.
 
 * We will try to follow something resembling a [proper semantic versioning scheme](http://semver.org/) - MAJOR.MINOR.PATCH.  
   * PATCH is for bug fixes and non-disruptive internal infrastructure changes only.  
   * MINOR is incremented for added features but no API changes.  
   * MAJOR is for API changes.
-* **Galapagos** doesn't really define its own public API; it would be odd for another piece of software to depend on it directly.  As such, we will lock the MAJOR version of **Galapagos** to the Tortoise MAJOR version.  
-* It is possible to add features to Galapagos without adding to **Tortoise**, so the the MINOR version of **Galapagos** will always outpace **Tortoise**'s MINOR version.  
+* **Galapagos** doesn't really define its own public API; it would be odd for another piece of software to depend on it directly.  As such, we will lock the MAJOR version of **Galapagos** to the **Tortoise** MAJOR version.  
+* It is possible to add features to **Galapagos** without adding to **Tortoise**, so the the MINOR version of **Galapagos** will always outpace **Tortoise**'s MINOR version.  
 * And the PATCH version will probably change regularly for both.  
 
 ## Process for Release  
