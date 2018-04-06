@@ -1,5 +1,3 @@
-## Authoring Mode
-
 Like desktop NetLogo, NetLogo Web now also has support for authoring models (e.g. change "Code" content and creating/editing/moving/resizing/deleting widgets).  Unlike in desktop NetLogo, though, NetLogo Web models operate in one of two different modes at any given time: Interactive mode or Authoring mode.  To toggle between the two modes, click the gray lock icon in the top-left corner of model area (right below the "powered by NetLogo" link).  While in Interactive mode, the model is usable like normal, and that widgets cannot be added, removed, resized, repositioned, or edited.  While in Authoring mode, the Command Center and widgets are disabled, and the model cannot run or be interacted with, while widgets *can* be added, removed, resized, repositioned, and edited.  The model's "Info" content can only be modified in Authoring mode.  The model's "Code" content can be modified in either mode.
 
 Since the subject of this tutorial is "how to use Authoring mode", the rest of this document will assume that your model is currently in Authoring mode.
