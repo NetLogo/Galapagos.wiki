@@ -26,7 +26,7 @@ Note: NetLogo Web does not yet support multi-widget selections.
 
 ### Deletion
 
-With the exception of the View widget, all widgets can also be deleted.  In order to delete a widget, select it and press the `Delete` key on your keyboard (unless you're on a Mac, in which case, your `Delete` is treated like `Backspace` on non-Mac computers, and won't delete the widget and might lead to going back a page), or right-click the widget and select "Delete".
+With the exception of the View widget, all widgets can also be deleted.  In order to delete a widget, select it and press the `Delete` key on your keyboard (unless you're on a Mac, in which case, your `Delete` is treated like `Backspace` is on non-Mac computers, and won't delete the widget, and might lead to your browser going to the previous page), or right-click the widget and select "Delete".
 
 Note: Deleting a widget can cause the model to start generating compilation errors (e.g. if you delete a Slider widget that declares a variable that is referenced in the "Code" section).  Of course, this can be remedied by adding a new widget that declares that global variable, or by editing the "Code" tab or broken widgets to remove references to the now-removed variable.
 
