@@ -2,11 +2,11 @@
 
 It's basically just a Play application that serves up NetLogo Web pages.  To learn more about the various facets of the project, see [the Tortoise GitHub repository](https://github.com/NetLogo/NetLogo/wiki/Tortoise).
 
-# Galapagos development team
+# NetLogo Web development team
 
-current: Jason Bertsche, Bryan Head, Robert Grider
+current: Jeremy Baker, Jason Bertsche
 
-past: Jordan Timmermann, Seth Tisue, Frank Duncan, Philip Woods
+past: Robert Grider, Bryan Head, Sarah Lim, Camden Clark, Daniel Perlovsky, Jordan Timmermann, Seth Tisue, Frank Duncan, Philip Woods
 
 Discussion about development is on the [netlogo-devel Google Group](https://groups.google.com/forum/?fromgroups#!forum/netlogo-devel).
 
