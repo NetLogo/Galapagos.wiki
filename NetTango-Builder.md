@@ -12,6 +12,8 @@ The intended workflow is:
 - Test and tweak until it's ready.
 - Export the finished HTML page, post it somewhere, and use!
 
+For a detailed breakdown of the process, check out the [[NetTango Builder tutorial]].
+
 ### Buttons
 
 - **Add New Block Space** - adds a new, separate block workspace.  Multiple block workspaces can be used to separate logical content - Sheep from Wolves, Setup from Actions, whatever is appropriate to the model.
