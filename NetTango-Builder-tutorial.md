@@ -76,11 +76,15 @@ end
 
 Now, below the model, we can click **Add New Block Space** and enter a name instead of **Block Space 1**, how about **Slime Actions**?
 
+[[images/2-Block_space_added.png]]
+
 ## Add a Procedure
 
 Procedures are the links between the NetLogo model and the NetTango code.  All blocks in NetTango must be placed under a procedure, and NetTango will generate the NetLogo code for those procedures.  We then just modify the NetLogo code to call out to those procedures as appropriate and we should be in business.
 
 In our **Slime Actions** block space we can clock **Add Block** > **Basics** > **Procedure**.  The resulting popup let's us make modifications to our block.  All we'll change here is the **Display Name** to `slime actions` and the **Code Format** to `to slime-actions`.  Click **Add New Block** when done, and we should see `slime actions` in our block space, and we can drag it onto the "live" area.
+
+[[images/3-New_procedure.png]]
 
 ## Results of Adding a Procedure
 
@@ -117,6 +121,8 @@ Our slimes are sitting around, doing nothing at all!  Let's add a couple of comm
 
 Again, in our **Slime Actions** block space we can clock **Add Block** > **Turtle Commands** > **Forward**.  You can check out the predefined settings in the block definition window.  Notice the **Display Name** which will be given to the block in the NetTango UI, the **Type** which defines this block as a **Command** (a single chunk of NetLogo code to insert into a procedure), and the **Code Format**, which in this cases uses the `fd {0}` to denote a parameter that the user can change in the block.  The **steps** parameter value will be substituted in for the `{0}` when the NetLogo code is compiled.
 
+[[images/4-Forward_command.png]]
+
 We should stop and test, checking that if we add our forward block to the **slime actions** block in the NetTango space, then **Recompile**, **setup**, and **go**, that our slimes should now move forward with turning or dropping any chemical.
 
 ## Add Wiggle Command
@@ -127,25 +133,37 @@ But wait!  There is a little more work to do here.  The existing model used `wig
 
 That's enough to have a parameter to play with in the UI, but it doesn't put the value in code anywhere.  For that we have to change the **Code Format** to `left (random {0} - ({0} / 2) + {1})`, where `{1}` will reference our new bias parameter.  Once done, we're ready to test again, so **Recompile**, **setup**, and **go**.  Set the **bias** to a large negative number and confirm our slimes mostly wiggle to one direction.
 
+[[images/5-Wiggle_bias_parameter.png]]
+
 ## A Quick Break
 
 Here is what our block space currently looks like.  You can grab the model at this point from here, too.  Just use **Import NetTango JSON** to load it up.
+
+[[images/5b-Break_time.png]]
 
 ## Add a Custom Drop Chemical Command
 
 Now we want another turtle command, but this one is totally custom.  In our **Slime Actions** block space we can clock **Add Block** > **Basics** > **Command**.  Let's set the **Display name** to `drop chemical`, and set the **Code Format** to `set chemical chemical + 2`.  **Add New Block** and then test it as we used to now.  We should have slimes that move forward, wiggle, and drop a little green chemical that diffuses out.
 
+[[images/6-Drop_chemical_command.png]]
+
 ## Add an If Statement
 
 In our **Slime Actions** block space we can clock **Add Block** > **Basics** > **if**.  Set the **Display Name** to `if chemical strength`, and the **Code Format** to `if chemical > {0}`.  That `{0}` will be the **sniff-threshold** widget replacement - so add a new parameter, **Name** of `amount`, **Type** of `range`, leave **Unit label** blank, **Default** of `1`, a **Min** of `0`, a **Max** of `1`, and a **Step size** of `1`.  There isn't much to test here, but go ahead and add the if block to our chain and **Recompile** the model code to make sure everything is working.
+
+[[images/7-If_chemical_statement.png]]
 
 ## Add a Custom Turn Towards Chemical Command
 
 We're almost done!  One more custom command.  In our **Slime Actions** block space we can clock **Add Block** > **Basics** > **Command**.  Let's set the **Display name** to `turn toward chemical`, and set the **Code Format** to `turn-toward-chemical`.  **Add New Block** once done.  We can put this block inside our **if chemical stregth** block to test it.  If everything is working right, we should now have a block-based model that duplicates the code-based functionality.
 
+[[images/8-Progress_so_far.png]]
+
 ## Widget Clean-Up
 
 One more step is to clean-up the model UI.  We no longer need some of the widgets, so we can click the **Mode: Interactive** lock icon on the model to enter **Mode: Authoring**.  Then right click and delete the **wiggle-bias**, **wiggle-angle**, and **sniff-threshold** widgets.
+
+[[images/9-Deleting_widgets.png]]
 
 ## Add Sniff Angle Parameter
 
@@ -154,6 +172,8 @@ But wait!  What about the **sniff-angle** widget?  We didn't recreate it's funct
 Start in the NetLogo Code of the model, change the `to turn-toward-chemical  ;; turtle procedure` procedure definition to take a parameter, `to turn-toward-chemical [sniff-angle]  ;; turtle procedure`.  If you try to recompile now you'll get a different error than before.  Close the NetLogo Code, and go back to the NetTango block spaces.
 
 In the **Slime Actions** block space, click **Modify Blocks** > **turn toward chemical** > **edit**.  First, edit the **Code Format** to be `turn-toward-chemical {0}`.  Then **Add Parameter** with: **Name** of `sniff angle`, **Type** of `range`, **Unit label** of `°`, **Default** of `45`, a **Min** of `0`, a **Max** of `180`, and a **Step size** of `5`.  **Update Block** when complete.
+
+[[images/10-Turn_towards_chemical_command.png]]
 
 ## Exporting Work
 
