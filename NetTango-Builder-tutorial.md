@@ -137,7 +137,7 @@ That's enough to have a parameter to play with in the UI, but it doesn't put the
 
 ## A Quick Break
 
-Here is what our block space currently looks like.  You can grab the model at this point from here, too.  Just use **Import NetTango JSON** to load it up.
+Here is what our block space currently looks like.  You can grab [the model at this point from here, too](resources/Slime-tutorial_short_break.ntjson) (might need to right-click and save-as to download).  Just use **Import NetTango JSON** to load it up.
 
 [[images/5b-Break_time.png]]
 
@@ -181,7 +181,7 @@ You can take a minute to play around with the checkboxes to hide various compone
 
 Don't forget to also hit **Export NetTango JSON**.  This gives you a file you can re-import into the NetTango builder later on using **Import NetTango JSON** if you have other changes you wish to make.
 
-[Here is the final NetTango builder code](resources/Slime-tutorial_final.ntjson).
+[Here is the final NetTango builder code](resources/Slime-tutorial_final.ntjson) (might need to right click and save as to download as a file).
 
 ## Conclusion
 
