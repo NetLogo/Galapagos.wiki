@@ -4,6 +4,8 @@ This tutorial will walk you through modifying an existing NetLogo model to combi
 
 First things first if the model is new to us, we want to look at the model, play with it, read up on it in the **Info** tab, and decide what parts of it we want to turn into blocks.  While it's possible to try to convert a model's code line-by-line to blocks, using such fine-grained blocks is probably going to be confusing and difficult for users to use.
 
+[[images/1-Slime_model_ready.png]]
+
 The slime model isn't too complex, we can see it only has a few widgets, and the code is less than 50 lines long, including comments.
 
 ```netlogo
