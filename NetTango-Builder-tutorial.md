@@ -181,6 +181,8 @@ You can take a minute to play around with the checkboxes to hide various compone
 
 Don't forget to also hit **Export NetTango JSON**.  This gives you a file you can re-import into the NetTango builder later on using **Import NetTango JSON** if you have other changes you wish to make.
 
+[Here is the final NetTango builder code](resources/Slime-tutorial_final.ntjson).
+
 ## Conclusion
 
 And that's that!  This is a relatively simple model, but hopefully these steps give you ideas about how to convert other models to blocks.  The big takeaways are:
