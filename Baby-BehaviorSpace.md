@@ -12,6 +12,7 @@ window.addEventListener("message", function (e) {
 
 // Build a parameter set for Wolf-Sheep Predation
 args = {
+  experimentName: "BBS Wolf-Sheep example",
   parameterSet: {
     type: "cartesianProduct"
   , variables: [{
@@ -58,6 +59,7 @@ type VariableConfig = {
                                                                                         
 type BehaviorSpaceConfig =
   {
+    experimentName:      String
     parameterSet:        { type: "discreteCombos",   combos:    Array[Object[Any]]    }
                        | { type: "cartesianProduct", variables: Array[VariableConfig] }
     repetitionsPerCombo: Number
