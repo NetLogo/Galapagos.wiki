@@ -14,23 +14,23 @@ Even though **Tortoise** and **Galapagos** are primarily only used by the CCL fo
 
 ## Process for Release  
 
-* Add any commits to the **Galapagos** `staging` branch as they are completed.  All tests should pass.
-  * It is permissible to force-push fixes to `staging` to fix omissions or small bugs in order to preserve a linear commit history, but hopefully this will be a rare occurrence.  
+* Add any commits to the **Galapagos** `master` branch as they are completed.  All tests should pass.
+  * It is permissible to force-push fixes to `master` to fix omissions or small bugs in order to preserve a linear commit history, but hopefully this will be a rare occurrence.  
   * Verify that the changes don't have any undesirable side-effects and perform any other smoke testing needed at [https://staging.netlogoweb.org](https://staging.netlogoweb.org).
-* Release `staging` to `master` on a schedule, hopefully every two weeks, marking the release with a matching tag in Github.
+* Release `master` to `production` on a schedule, hopefully every two weeks, marking the release with a matching tag in Github.
   * Decide on a patch or minor version increase (major should track Tortoise).  
   * The final commit should be to update the release notes and `NETLOGO_VERSION` in **Galapagos**.  
     * Grab anything relevant from the **Galapagos** commits, along with the Tortoise and NetLogo commits if there are updates to those upstream packages.  
     * Bug fixes and features should be included in release notes.  Strictly internal issues such as refactoring, dependency updates without new features, and similar can be omitted.
     * Add the version number along with the date for the release, also.  
-  * Merge `staging` to `master` and push to Github for Jenkins deploy.  
+  * Merge `master` to `production` and push to Github for Jenkins deploy.  
   * Mark the **Galapagos** release commit with a proper release Tag.  
 * If the release included a published **Tortoise** update, also mark the appropriate commit in Tortoise's `master` branch with a Github release tag.
   * Make sure to decide on a patch or minor version increase.  
 
 ## Emergencies
 
-If an update has to go out immediately, for an urgent bug fix or a feature, it should bypass the `staging` branch and be pushed immediately to `master`, once properly tested on its own.  Release tags should then be added as normal for **Galapagos** and **Tortoise**, if appropriate.  The `staging` branch will have to rebase to the new `master` before the normal deploy cycle can continue.  
+If an update has to go out immediately, for an urgent bug fix or a feature, it should bypass the `master` branch and be pushed immediately to `production`, once properly tested on its own.  Release tags should then be added as normal for **Galapagos** and **Tortoise**, if appropriate.  The `master` branch will have to rebase to the new `production` before the normal deploy cycle can continue.  
 
 ## Future Items
 
