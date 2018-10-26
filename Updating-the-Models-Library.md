@@ -37,4 +37,4 @@ Now to actually update Galapagos.  These commands assume you're running in the G
   * `rm -rf public/modelslib/{bin,build.sbt,crossreference.conf,sbt,src,project}`
 * Commit the new and updated Galapagos modelslib files. 
 
-Once the Galapagos commits are pushed to the `master` branch, the Jenkins setup will take care of copying the files off to the production server (see the Jenkinsfile).
+Once the Galapagos commits are pushed to the `production` branch, the Jenkins setup will take care of copying the files off to the production server (see the Jenkinsfile).
