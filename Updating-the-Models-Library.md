@@ -17,7 +17,7 @@ git reset --hard $COMMIT_HASH
 ```
 
 * Run model dumps to see what changed.
-  * `compilerJVM/testOnly *TestModelDumps`
+  * `netLogoWeb/testOnly *ModelDumpTests`
 * Run changed models through the TestModels tests, just in case.  Resolve any issues.
   * `netLogoWeb/testOnly *TestModels -- -z ChangedModelOne -z ChangedModelTwo`
 * Add and commit the models and any testing fixes in Tortoise.
