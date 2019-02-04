@@ -27,7 +27,7 @@ Galapagos depends heavily on Tortoise to handle a lot of the work of running mod
 * To handle some submodule setup and other items, the easiest way is to run `./nightly.sh` to initialize your repository.
   * You stop the execution after about **10 minutes** when first initializing the repo, once you see test results start happening.  
 * After the script has finish executing, launch SBT by running `./sbt`.  
-  - Run `./sbt` and **not** `sbt`.  The `./sbt` shell script handles some pathing and other issues that you probably don't want to deal with.  
+  - Run `./sbt.sh` and **not** `sbt`.  The `./sbt.sh` shell script handles some pathing and other issues that you probably don't want to deal with.  
 
 For more info on building and testing Tortoise, see [the Tortoise wiki](https://github.com/NetLogo/Tortoise/wiki).  
 
