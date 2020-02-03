@@ -177,9 +177,9 @@ In the **Slime Actions** block space, click **Modify Blocks** > **turn toward ch
 
 ## Exporting Work
 
-You can take a minute to play around with the checkboxes to hide various components (but the defaults are fine).  Hit **Export NetTango Page** to get a stand-alone HTML page that you can post wherever you like to play around with the slimes using blocks.
+You can take a minute to play around with the checkboxes to hide various components (but the defaults are fine).  Hit **Files** > **Export NetTango Page** to get a stand-alone HTML page that you can post wherever you like to play around with the slimes using blocks.
 
-Don't forget to also hit **Export NetTango JSON**.  This gives you a file you can re-import into the NetTango builder later on using **Import NetTango JSON** if you have other changes you wish to make.  You can also post this file online and hot-link to it for usage without exporting he standalone HTLM file.
+Don't forget to also hit **Files** > **Export standalone HTML file**.  This gives you a file you can re-import into the NetTango builder later on using **Files** > **Import NetTango JSON file** if you have other changes you wish to make.  You can also post this file online and hot-link to it for usage without exporting he standalone HTLM file.
 
 [Here is the final NetTango builder code](resources/Slime-tutorial_final.ntjson) (might need to right click and save as to download as a file).
 
