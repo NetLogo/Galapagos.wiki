@@ -6,7 +6,7 @@ Often you want to save progress of a NetTango model, so that users can reload th
 
 If you have an exported NetTango standalone page called `Wolves-and-sheep.html`, you can embed it in an `iframe` and enable "auto save" of block changes to browser local storage like this:
 
-```
+```html
 <html>
   <head>
     <title>Wolves and Sheep Wrapper</title>
@@ -31,7 +31,7 @@ Each exported NetTango standalone page gets a unique `storageId` string value in
 
 If you want to reset the local storage so the user is left with the original code the page was exported with, you can run this in the web developer console, or you can attach the `resetNetTango` function to a reset button for the user to click:
 
-```
+```javascript
 function resetNetTango() {
   var netTango = window.frames[0].netTango;
   netTango.storage.set('playProgress', { });
