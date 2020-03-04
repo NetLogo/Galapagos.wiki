@@ -70,10 +70,8 @@ Whatever site you host your NetTango model at must allow [cross-origin resource 
 
 The NetTango Builder is not yet a production-quality application, and numerous improvements are already envisioned.  This list is not comprehensive and there are many more suggestions we're tracking, but it is presented to give an idea of the larger items the team is already thinking about.
 
-- Auto-save of work in progress, instead of saving during export.
-- Undo/redo of changes.
 - More interactivity for editing blocks such as dragging them to different locations in the block menu.
-- Add code highlighting in the block edit form's code format boxes, the NetLogo Code output box, and maybe the NetTango workspace JSON area.
+- Add code highlighting to the NetLogo Code output box, and maybe the NetTango workspace JSON area.
 - Some direct support for creating and updating variables with blocks, both global and local.
 - Better support for the expression editor, allow it to do more interest things including interacting with variables.
 - Provide some way to restrict where blocks can be placed in a program, either for NetLogo syntactical correctness or for modeling purposes.
