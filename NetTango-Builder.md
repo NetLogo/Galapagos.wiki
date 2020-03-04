@@ -22,7 +22,7 @@ For a detailed breakdown of the process, check out [this in-depth NetTango Ants 
   - **Clear Model and Spaces** - everything will be gone, and you'll have a blank slate to start from.  Note, if you hit this on accident (even though it confirms), you can reload the page and you'll be back at the last point before you saved or exported.
   - **Import NetLogo model** - imports a NetLogo model file to use as the base for the project.
   - **Choose NetLogo library model** - selects a NetLogo library model to use as the base for the project.
-  - **Import NetTango project** - imports a file created with the **Export NetTango JSON** button.
+  - **Import NetTango project** - imports a file created with the **Export NetTango project** button.
   - **Export NetTango project** - exports the NetLogo model and NetTango workspaces into a text file so you can do whatever you'd like with it - keep it in a better storage area, share it with someone else, use it on a different computer.  You can also post it online and hot-link to it for use without exporting the static HTML file.  Also saves your work to local storage.
   - **Export standalone HTML file** - creates a standalone HTML page that contains the NetLogo model, the NetTango spaces, and the visual tweaks ready to use.  Also saves your work to local storage.
   - **Preview standalone HTML page** - opens the current model in play mode display, so you can see how it will appear once exported.
