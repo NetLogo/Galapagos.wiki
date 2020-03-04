@@ -20,13 +20,17 @@ For a detailed breakdown of the process, check out [this in-depth NetTango Ants 
 
 - **Files** - opens the file operations menu:
   - **Clear Model and Spaces** - everything will be gone, and you'll have a blank slate to start from.  Note, if you hit this on accident (even though it confirms), you can reload the page and you'll be back at the last point before you saved or exported.
-  - **Import NetTango JSON file** - imports a file created with the **Export NetTango JSON** button.
-  - **Export NetTango JSON file** - exports the NetLogo model and NetTango workspaces into a text file so you can do whatever you'd like with it - keep it in a better storage area, share it with someone else, use it on a different computer.  You can also post it online and hot-link to it for use without exporting the static HTML file.  Also saves your work to local storage.
+  - **Import NetLogo model** - imports a NetLogo model file to use as the base for the project.
+  - **Choose NetLogo library model** - selects a NetLogo library model to use as the base for the project.
+  - **Import NetTango project** - imports a file created with the **Export NetTango JSON** button.
+  - **Export NetTango project** - exports the NetLogo model and NetTango workspaces into a text file so you can do whatever you'd like with it - keep it in a better storage area, share it with someone else, use it on a different computer.  You can also post it online and hot-link to it for use without exporting the static HTML file.  Also saves your work to local storage.
   - **Export standalone HTML file** - creates a standalone HTML page that contains the NetLogo model, the NetTango spaces, and the visual tweaks ready to use.  Also saves your work to local storage.
   - **Preview standalone HTML page** - opens the current model in play mode display, so you can see how it will appear once exported.
+- **Undo** - Undoes the last change to the project.
+- **Redo** - Redoes the last undone change to the project.
 - **Options...** - opens the options for the model, including visual style options for the NetLogo model and block colors
 - **Add New Block Space** - adds a new, separate block workspace.  Multiple block workspaces can be used to separate logical content - Sheep from Wolves, Setup from Actions, whatever is appropriate to the model.
-- **Save Progress** - saves the NetLogo model, NetTango block spaces, and visual tweaks into your browser's local storage.  If you close and re-open the builder page you can pick up where you left off.
+- **Help** - Links to this document and the NetTango tutorial.
 
 ### Pre-Defined Block Definitions
 
