@@ -72,6 +72,14 @@ Here is an example linking to the final model from the tutorial:
 
 Whatever site you host your NetTango model at must allow [cross-origin resource sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS).  More tips for setting this up for your model host are in the [the docs for sharing models on NetLogo Web](http://netlogoweb.org/docs/faq#hosting-nlw-files).
 
+## Development
+
+The development workflow for the NetTango Builder is similar to [working on Galapagos in general](https://github.com/NetLogo/Galapagos/wiki/Building-and-running).  The Builder contains [the UI code for creating and changing blocks](https://github.com/NetLogo/Galapagos/tree/master/app/assets/javascripts/nettango), and submitting them to [the NetTango core library](https://github.com/NetTango/NetTango).  That library contains the code to create the drag-and-drop block workspaces, as well as to generate the NetLogo code from any program chains in a workspace.
+
+If you need to make changes to the core NetTango library, you can see [the directions in the `nettango-package.sh` script](https://github.com/NetLogo/Galapagos/blob/master/scripts/nettango-package.sh) for how to quickly test your work out in Galapagos.
+
+To enable debug mode in the production or staging environments for the NetTango Builder, simply open a web console and enter `netTango.setDebugMode(true)`.  This will log to the devel console the generated NetLogo code and attribute variable updates to see how the code is being rewritten directly.  Debug mode is enabled by default when working with a local development environment.
+
 ## Needed Features / Improvements
 
 The NetTango Builder is not yet a production-quality application, and numerous improvements are already envisioned.  This list is not comprehensive and there are many more suggestions we're tracking, but it is presented to give an idea of the larger items the team is already thinking about.
