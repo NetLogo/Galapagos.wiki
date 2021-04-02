@@ -62,13 +62,13 @@ The simplest way to share a NetTango Builder model is to use the **Files** > **E
 
 The other way to share a NetTango Builder model is by hot-linking to the NetTango JSON file that you exported with the **Files** > **Export NetTango JSON file** menu item.  You can then post this file on a website, and link the NetLogo Web site to it in order to run it.  The NetTango model files are relatively small, and the NetLogo Web and NetTango code is typically cached by web browsers, which greatly reduces time to get things compiled and running.
 
-- To share for editing, use `https://netlogoweb.org/ntango-build?netTangoModel=$LINK_TO_YOUR_MODEL`
-- To share in play mode without editing features, use `https://netlogoweb.org/ntango-play-standalone?netTangoModel=$LINK_TO_YOUR_MODEL`.
+- To share for editing, use `https://netlogoweb.org/nettango-builder?netTangoModel=$LINK_TO_YOUR_MODEL`
+- To share in play mode without editing features, use `https://netlogoweb.org/nettango-player?playMode=true&netTangoModel=$LINK_TO_YOUR_MODEL`.
 
 Here is an example linking to the final model from the tutorial:
 
-- For editing: http://netlogoweb.org/ntango-build?netTangoModel=https://raw.githubusercontent.com/wiki/NetLogo/Galapagos/resources/Slime-tutorial_final.ntjson
-- For playing: http://netlogoweb.org/ntango-play-standalone?netTangoModel=https://raw.githubusercontent.com/wiki/NetLogo/Galapagos/resources/Slime-tutorial_final.ntjson
+- For editing: http://netlogoweb.org/nettango-builder?netTangoModel=https://raw.githubusercontent.com/wiki/NetLogo/Galapagos/resources/Slime-tutorial_final.ntjson
+- For playing: http://netlogoweb.org/nettango-player?playMode=true&netTangoModel=https://raw.githubusercontent.com/wiki/NetLogo/Galapagos/resources/Slime-tutorial_final.ntjson
 
 Whatever site you host your NetTango model at must allow [cross-origin resource sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS).  More tips for setting this up for your model host are in the [the docs for sharing models on NetLogo Web](http://netlogoweb.org/docs/faq#hosting-nlw-files).
 
