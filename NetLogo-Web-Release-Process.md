@@ -24,7 +24,6 @@ Even though **Tortoise** and **Galapagos** are primarily only used by the CCL fo
 * Update the models library in Tortoise and Galapagos if there are any changes to bring in.
 * Decide on release versions for Tortoise and Galapagos.
 * If there are Tortoise changes for the release not yet published and used in Galapagos, publish them from Tortoise and update the version in Galapagos' `build.sbt`.
-  * Make sure to `macrosJS/clean` and `macrosJVM/clean` before publishing!  The extension syntax files can be missed because Tortoise won't see their update as requiring a recompile before publishing.
 * Update the  `NETLOGO_VERSION` in `session-lite.coffee`.
 * Update the release notes.
   * Grab anything relevant from the **Galapagos** commits, along with the Tortoise and NetLogo commits if there are updates to those upstream packages.
