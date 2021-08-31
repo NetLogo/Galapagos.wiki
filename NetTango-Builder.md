@@ -14,7 +14,7 @@ The intended workflow is:
   - Export as an HTML page, post it somewhere, and use!  It's totally self-contained.
   - Export the NetTango project file, post it somewhere, and hot-link to it!
 
-For a detailed breakdown of the process, check out [this in-depth NetTango Ants tutorial](https://anttango.netlify.com) or this older [[NetTango Builder tutorial]].
+For a detailed breakdown of the process, check out [this in-depth NetTango Ants tutorial](https://ccl.northwestern.edu/nettangoweb/tutorial) or this older [[NetTango Builder tutorial]].
 
 ### Buttons
 
