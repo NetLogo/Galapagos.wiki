@@ -4,10 +4,10 @@ Galapagos depends heavily on Tortoise to handle a lot of the work of running mod
 
 # Installing
 
-* Install [Java 8 **JDK**](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-  * You need to make sure that you have Java 8 in particular on your `PATH`.  Otherwise, when you attempt to run SBT, you will get an error like `Unsupported major.minor version 51.0`.
+* Install a Java 17 JDK.  Any OpenJDK should work fine, or Oracle's if you prefer.  [Liberica's JDK is a fine choice](https://bell-sw.com/pages/downloads/) if you aren't sure which to choose.  
+  * You need to make sure that you have the installed Java 17 in particular on your `PATH`.  Running `javac -version` at a command prompt or terminal should give the appropriate version.
 * Install [SBT](http://www.scala-sbt.org/) (on Mac OS X: `brew install sbt`)
-* Install [Node](https://nodejs.org/en/download/) and NPM (on Mac OS X: `brew install node` installs both)
+* Install [Node](https://nodejs.org/en/download/) and NPM (on Mac OS X: `brew install node` installs both).  At least Node.js 12 is required for Galapagos, 16 is recommended.
 * Clone the Galapagos repository using `git clone https://github.com/NetLogo/Galapagos.git` and the Tortoise repository `git clone https://github.com/NetLogo/Tortoise.git`
   * If you intend to work in your own forked repositories, you can use those instead.
 
