@@ -34,7 +34,7 @@ Now to actually update Galapagos.  These commands assume you're running in the G
   * `cp -r path/to/models/* public/modelslib/` 
 * Remove some excess directories and files that come along for the ride.  
   * `bin`, `src`, and `project` are currently the ones that need removing, depending on how the library changes there may be more or less.  
-  * `rm -rf public/modelslib/{bin,build.sbt,crossReference.conf,Jenkinsfile,sbt.sh,src,project}`
+  * `rm -rf public/modelslib/{.github,.gitignore,.jvmopts,bin,build.sbt,crossReference.conf,sbt.sh,src,project}`
 * Commit the new and updated Galapagos modelslib files. 
 
 Once the Galapagos commits are pushed to the `production` branch, the Jenkins setup will take care of copying the files off to the production server (see the Jenkinsfile).
