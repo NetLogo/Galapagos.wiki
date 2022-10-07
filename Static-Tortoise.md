@@ -25,7 +25,7 @@ At the moment, all absolute URLs are http.
 #### Uploading Scraped Site
 The scraped site can be uploaded to amazon via the `scrapeUpload` command. This is configured within Galapagos in a way that could support multiple environments in the future, although at the moment there is only a single environment (production). Please see the Amazon Cloudfront Upload Process (below) for a more in-depth look at what happens behind the scenes.
 
-In most cases, Travis will upload the `master` (staging) and `production` branches automatically.  If, however, you need to deploy from your local machine, you will need to setup an Amazon credentials file. This file is located at `~/.aws/credentials` and should have the format:
+In most cases, Jenkins will upload the `master` (staging) and `production` branches automatically.  If, however, you need to deploy from your local machine, you will need to setup an Amazon credentials file. This file is located at `~/.aws/credentials` and should have the format:
 ```
 [<credentialname>]
 aws_access_key_id=<accesskeyid>
@@ -34,9 +34,11 @@ aws_secret_access_key=<secretaccesskey>
 [<credential2name>]
 #...
 ```
-Our build is setup to look for the credential name `nlw-admin` on your local machine. Robert can provide you with access key and secret access key credentials to allow you to upload.
+Our build is setup to look for the credential name `nlw-admin` on your local machine. 
 
-Travis is configured to upload when the build succeeds on the `master` (staging) and `production` branches.  Travis Amazon credentials are specified as encrypted secrets within the Travis file. Note that `TRAVIS_BRANCH` is set to the targeted branch for Travis PR builds, so we must check that we are not building from a PR. It would be possible to deploy from multiple branches, assuming alternate environments had been setup, just add the branch name and amazon environment IDs to the Galapagos [`build.sbt`](https://github.com/NetLogo/Galapagos/blob/dfe73796ee21241609d5c26581ed91ed272c4a0c/build.sbt#L100-L109).
+Jenkins is configured to upload when the build succeeds on the `master` (staging) and `production` branches.  Jenkins Amazon credentials are specified as encrypted secrets within the Jenkins server. Note that `BRANCH_NAME` is set to the targeted branch for Jenkins PR builds, so we must check that we are not building from a PR. It would be possible to deploy from multiple branches, assuming alternate environments had been setup, just add the branch name and amazon environment IDs to the Galapagos [`build.sbt`](https://github.com/NetLogo/Galapagos/blob/master/build.sbt).
+
+There is a special `scrape-test` folder setup on `experiments.netlogo.web`.  When you push to the `scrape-test` branch, Jenkins will push to the corresponding location.  This is to allow for easier testing when there are changes to the scraping process and/or Play-Scrape tool, without having to push and test on `master` and `staging.netlogoweb.org`.  Once everything looks good on `https://experiments.netlogoweb.org/scrape-test` you can merge to `master` for the real push.  Note that the `scrapeUpload` does *not* delete contents on a push, so if you have significant changes it might be worth wiping the `scrape-test` folder before doing the push.  This way you'll be sure no stale pages are giving a "false positive" that things are working.
 
 #### Potential Enhancements to the Scraper
 The benefits of these enhancements should be weighed with respect to the cost of implementation and the expected length of service of Static NetLogo Web. If we're only going to be using NetLogo Web for a month while we get our feet under us, none of these are probably worthwhile. If we expect that time to be more than a year, perhaps a great many become worthwhile.
@@ -47,7 +49,7 @@ The benefits of these enhancements should be weighed with respect to the cost of
 
 ### Operational  Overview
 
-At present, the trial site is hosted on Amazon's CloudFront CDN at http://d38g0bcze6g0wy.cloudfront.net/ . CloudFront was chosen initially for its low, usage-based cost as well as Robert's familiarity with the Amazon system. The billing for the account is operated through SESP AWS Consolidated billing - any questions should go through Michael H. and he should be notified if we expect our bill to increase markedly in the future (for instance, spinning up a bunch of servers and/or databases for a production application server).
+At present, the trial site is hosted on Amazon's CloudFront CDN. The billing for the account is operated through SESP AWS Consolidated billing - any questions should go through Michael H. and he should be notified if we expect our bill to increase markedly in the future (for instance, spinning up a bunch of servers and/or databases for a production application server).
 
 #### Amazon CloudFront Upload Process
 
