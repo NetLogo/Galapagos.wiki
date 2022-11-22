@@ -4,18 +4,16 @@ Galapagos depends heavily on Tortoise to handle a lot of the work of running mod
 
 # Installing
 
-* Install a Java 17 JDK.  Any OpenJDK should work fine, or Oracle's if you prefer.  [Liberica's JDK is a fine choice](https://bell-sw.com/pages/downloads/) if you aren't sure which to choose.  
+* Install a Java 17 JDK.  Any OpenJDK should work fine, or Oracle's if you prefer.  [Liberica's JDK is a fine choice](https://bell-sw.com/pages/downloads/) if you aren't sure which to choose.
   * You need to make sure that you have the installed Java 17 in particular on your `PATH`.  Running `javac -version` at a command prompt or terminal should give the appropriate version.
 * Install [SBT](http://www.scala-sbt.org/) (on Mac OS X: `brew install sbt`)
-* Install [Node](https://nodejs.org/en/download/) and NPM (on Mac OS X: `brew install node` installs both).  At least Node.js 12 is required for Galapagos, 16 is recommended.
+* Install [Node](https://nodejs.org/en/download/) and NPM (on Mac OS X: `brew install node` installs both).  At least Node.js 14 is required for Galapagos, 16 is recommended.
 * Clone the Galapagos repository using `git clone https://github.com/NetLogo/Galapagos.git` and the Tortoise repository `git clone https://github.com/NetLogo/Tortoise.git`
   * If you intend to work in your own forked repositories, you can use those instead.
 
 ## Building and Running Galapagos
 
 * In your terminal, navigate into the root of the Galapagos repository folder.
-* You will need to run `yarn install` the first time after cloning to get the dependencies installed locally at the correct version.
-  * If you don't do this, you may see an error like `/app/assets/javascripts/TortoiseJS/agent/component/widget.coffee:23: unexpected = ".updateWidgetValue": (_, { proxies = {}, triggers = {}, values = {}}) ->` - this is because the package we use for CoffeeScript has an older version than what might be installed on your system.  You must have npm or yarn install the correct version for Galapagos to use.
 * Run the `sbt` command to start the build, test, and run tool.
 * Run the command `run <desired port number>` (port number is optional, defaults to 9000)
 * Open your browser and connect to the URL `http://localhost:<desired port number from above>`
