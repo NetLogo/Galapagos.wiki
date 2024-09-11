@@ -4,9 +4,9 @@ It's basically just a Play application that serves up NetLogo Web pages.  To lea
 
 # NetLogo Web development team
 
-current: Jeremy Baker, Jason Bertsche
+current: Jason Bertsche
 
-past: Robert Grider, Bryan Head, Sarah Lim, Camden Clark, Daniel Perlovsky, Jordan Timmermann, Seth Tisue, Frank Duncan, Philip Woods
+past: Jeremy Baker, Robert Grider, Bryan Head, Sarah Lim, Camden Clark, Daniel Perlovsky, Jordan Timmermann, Seth Tisue, Frank Duncan, Philip Woods
 
 Discussion about development is on the [netlogo-devel Google Group](https://groups.google.com/forum/?fromgroups#!forum/netlogo-devel).
 
