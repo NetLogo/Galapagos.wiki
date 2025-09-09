@@ -14,10 +14,10 @@ Even though **Tortoise** and **Galapagos** are primarily only used by the CCL fo
 
 ## Workflow
 
-* Add any commits to the **Galapagos** `master` branch as they are completed.  All tests should pass.
-  * It is permissible to force-push fixes to `master` to fix omissions or small bugs in order to preserve a linear commit history, but hopefully this will be a rare occurrence.
+* Add any commits to the **Galapagos** `main` branch as they are completed.  All tests should pass.
+  * It is permissible to force-push fixes to `main` to fix omissions or small bugs in order to preserve a linear commit history, but hopefully this will be a rare occurrence.
   * Verify that the changes don't have any undesirable side-effects and perform any other smoke testing needed at [https://staging.netlogoweb.org](https://staging.netlogoweb.org).
-* Release `master` to `production` on a schedule, hopefully every two weeks, marking the release with a matching tag in Github.
+* Release `main` to `production` on a schedule, hopefully every two weeks, marking the release with a matching tag in Github.
 
 ## Process for Release
 
@@ -30,10 +30,10 @@ Even though **Tortoise** and **Galapagos** are primarily only used by the CCL fo
   * Bug fixes and features should be included in release notes.  Strictly internal issues such as refactoring, dependency updates without new features, and similar can be omitted.
   * Add the version number along with the date for the release, also.
 * Do a quick check of the release notes and version locally.
-* Merge and push to `master` and run some smoke tests in staging once deployed.
+* Merge and push to `main` and run some smoke tests in staging once deployed.
 * Merge and push to `production` and run smoke tests in production once deployed.
 * Mark the release commit with a proper release tag.
-* **Tortoise**: If the release included a published Tortoise update, also mark the appropriate commit in Tortoise's `master` branch with a release tag.
+* **Tortoise**: If the release included a published Tortoise update, also mark the appropriate commit in Tortoise's `main` branch with a release tag.
 
 ## Smoke Testing
 
@@ -56,7 +56,7 @@ Here is a short list of things to smoke test when performing a release to stagin
 
 ## Emergencies
 
-If an update has to go out immediately, for an urgent bug fix or a feature, it should bypass the `master` branch and be pushed immediately to `production`, once properly tested on its own.  Release tags should then be added as normal for **Galapagos** and **Tortoise**, if appropriate.  The `master` branch will have to rebase to the new `production` before the normal deploy cycle can continue.
+If an update has to go out immediately, for an urgent bug fix or a feature, it should bypass the `main` branch and be pushed immediately to `production`, once properly tested on its own.  Release tags should then be added as normal for **Galapagos** and **Tortoise**, if appropriate.  The `main` branch will have to rebase to the new `production` before the normal deploy cycle can continue.
 
 ## Future Items
 
