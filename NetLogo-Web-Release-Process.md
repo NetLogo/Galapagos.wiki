@@ -25,11 +25,13 @@ Even though **Tortoise** and **Galapagos** are primarily only used by the CCL fo
 * Decide on release versions for Tortoise and Galapagos.
 * If there are Tortoise changes for the release not yet published and used in Galapagos, publish them from Tortoise and update the version in Galapagos' `build.sbt`.
 * Update the  `NETLOGO_VERSION` in `session-lite.coffee`.
-* Update the release notes.
+* Update the release notes in `whatsNew.scala.html`.
   * Grab anything relevant from the **Galapagos** commits, along with the Tortoise and NetLogo commits if there are updates to those upstream packages.
   * Bug fixes and features should be included in release notes.  Strictly internal issues such as refactoring, dependency updates without new features, and similar can be omitted.
   * Add the version number along with the date for the release, also.
-* Do a quick check of the release notes and version locally.
+* Do a quick check of the release notes and version changes locally.  Make a commit with these changes.
+* Extract a standlone bundle from `localhost:9000/standalone?empty` (Export: HTML) to save as `public/versions/#.#.#.html` with the new version number as the name.
+  - **Note:**  THis must be done after the version change commit is complete and finalized.  You must extract the bundle with a clean repository (no uncomitted changes) or the bundle will contain a `-dirty` commit hash for the `netlogo-version`.  If you need to force a change to the version commit, you must also regenerate a clean HTML file.  Yes this is finicky and should be automated.
 * Merge and push to `main` and run some smoke tests in staging once deployed.
 * Merge and push to `production` and run smoke tests in production once deployed.
 * Mark the release commit with a proper release tag.
