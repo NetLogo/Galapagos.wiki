@@ -8,7 +8,7 @@ current: Jason Bertsche, Jeremy Baker
 
 past: Robert Grider, Bryan Head, Sarah Lim, Camden Clark, Daniel Perlovsky, Jordan Timmermann, Seth Tisue, Frank Duncan, Philip Woods
 
-Discussion about development is on the [netlogo-devel Google Group](https://groups.google.com/forum/?fromgroups#!forum/netlogo-devel).
+Discussion about development is on the [NetLogo Community Forum](https://forum.netlogo.org/).
 
 Galapagos, Tortoise, and Teletortoise are all part of NetLogo, which is open source software. Participation from interested open source contributors is very much welcome.
 
